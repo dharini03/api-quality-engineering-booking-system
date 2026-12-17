@@ -67,7 +67,7 @@ Booking_API_Quality_Engineering/
 ├── test-plan/
 │
 ├── test-cases/
-│   └── Booking_API_Test_Case_Register.xlsx
+│   └── Booking_API_Test_Cases.xlsx
 │
 ├── postman/
 │   └── Booking_API_Quality_Engineering.postman_collection.json
